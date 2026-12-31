@@ -1,13 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/app_localizations.dart';
+
 class HistoryScreen extends StatelessWidget {
   const HistoryScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('History')),
-      body: const Center(child: Text('No saved calculations')),
+      appBar: AppBar(title: Text(l10n.historyTitle)),
+      body: Center(child: Text(l10n.historyEmpty)),
     );
   }
 }

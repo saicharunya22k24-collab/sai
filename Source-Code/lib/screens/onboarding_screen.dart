@@ -2,6 +2,9 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../core/app_localizations.dart';
+import '../widgets/language_selector.dart';
+
 /// Three-slide introduction flow shown before the main RainWater app shell.
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({
@@ -20,62 +23,61 @@ class OnboardingScreen extends StatefulWidget {
 }
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
-  static const List<_OnboardingSlide> _slides = [
+  static List<_OnboardingSlide> _buildSlides(AppLocalizations l10n) => [
     _OnboardingSlide(
-      badge: 'HARVEST SMARTER',
+      badge: l10n.slide1Badge,
       badgeIcon: Icons.water_drop_rounded,
-      title: 'Capture Every\nRaindrop',
-      description:
-          'Turn your rooftop into a dependable water source. Estimate annual rainwater collection using your roof area and local rainfall.',
+      title: l10n.slide1Title,
+      description: l10n.slide1Description,
       highlights: [
-        _SlideHighlight(Icons.roofing_rounded, 'Roof Area'),
-        _SlideHighlight(Icons.offline_bolt_rounded, 'Works Offline'),
+        _SlideHighlight(Icons.roofing_rounded, l10n.slide1Highlight1),
+        _SlideHighlight(Icons.offline_bolt_rounded, l10n.slide1Highlight2),
       ],
-      lightAccent: Color(0xFF0E7C86),
-      lightSecondary: Color(0xFF39B2B8),
-      darkAccent: Color(0xFF4CC9CF),
-      darkSecondary: Color(0xFF1F8A91),
+      lightAccent: const Color(0xFF0E7C86),
+      lightSecondary: const Color(0xFF39B2B8),
+      darkAccent: const Color(0xFF4CC9CF),
+      darkSecondary: const Color(0xFF1F8A91),
       illustration: _SlideIllustration.capture,
     ),
     _OnboardingSlide(
-      badge: 'PRECISION SIZING',
+      badge: l10n.slide2Badge,
       badgeIcon: Icons.tune_rounded,
-      title: 'Plan Tank & Roof\nCapacity',
-      description:
-          'Compare roof surface coefficients and storage tank sizes side by side so you can catch more water during peak rains.',
+      title: l10n.slide2Title,
+      description: l10n.slide2Description,
       highlights: [
-        _SlideHighlight(Icons.storage_rounded, 'Tank Sizing'),
-        _SlideHighlight(Icons.science_rounded, 'Runoff Factors'),
+        _SlideHighlight(Icons.storage_rounded, l10n.slide2Highlight1),
+        _SlideHighlight(Icons.science_rounded, l10n.slide2Highlight2),
       ],
-      lightAccent: Color(0xFF1B6CA8),
-      lightSecondary: Color(0xFF4FA3D9),
-      darkAccent: Color(0xFF6AB8F0),
-      darkSecondary: Color(0xFF2874A8),
+      lightAccent: const Color(0xFF1B6CA8),
+      lightSecondary: const Color(0xFF4FA3D9),
+      darkAccent: const Color(0xFF6AB8F0),
+      darkSecondary: const Color(0xFF2874A8),
       illustration: _SlideIllustration.sizing,
     ),
     _OnboardingSlide(
-      badge: 'SUSTAINABLE IMPACT',
+      badge: l10n.slide3Badge,
       badgeIcon: Icons.eco_rounded,
-      title: 'Track Savings &\nWater Goals',
-      description:
-          'Keep your past calculations handy, review water-saving progress over time, and follow practical harvesting tips anywhere.',
+      title: l10n.slide3Title,
+      description: l10n.slide3Description,
       highlights: [
-        _SlideHighlight(Icons.history_rounded, 'Saved History'),
-        _SlideHighlight(Icons.menu_book_rounded, 'Harvest Guide'),
+        _SlideHighlight(Icons.history_rounded, l10n.slide3Highlight1),
+        _SlideHighlight(Icons.menu_book_rounded, l10n.slide3Highlight2),
       ],
-      lightAccent: Color(0xFF1E8465),
-      lightSecondary: Color(0xFF4DBE95),
-      darkAccent: Color(0xFF5ED4A8),
-      darkSecondary: Color(0xFF258768),
+      lightAccent: const Color(0xFF1E8465),
+      lightSecondary: const Color(0xFF4DBE95),
+      darkAccent: const Color(0xFF5ED4A8),
+      darkSecondary: const Color(0xFF258768),
       illustration: _SlideIllustration.impact,
     ),
   ];
+
+  static const int _slideCount = 3;
 
   final PageController _pageController = PageController();
   int _currentPage = 0;
   double _pageOffset = 0;
 
-  bool get _isLastSlide => _currentPage == _slides.length - 1;
+  bool get _isLastSlide => _currentPage == _slideCount - 1;
 
   @override
   void initState() {
@@ -118,24 +120,24 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     );
   }
 
-  Color _interpolateAccent(Brightness brightness) {
-    final lower = _pageOffset.floor().clamp(0, _slides.length - 1);
-    final upper = _pageOffset.ceil().clamp(0, _slides.length - 1);
+  Color _interpolateAccent(List<_OnboardingSlide> slides, Brightness brightness) {
+    final lower = _pageOffset.floor().clamp(0, slides.length - 1);
+    final upper = _pageOffset.ceil().clamp(0, slides.length - 1);
     final t = (_pageOffset - lower).clamp(0.0, 1.0);
     return Color.lerp(
-      _slides[lower].accentFor(brightness),
-      _slides[upper].accentFor(brightness),
+      slides[lower].accentFor(brightness),
+      slides[upper].accentFor(brightness),
       t,
     )!;
   }
 
-  Color _interpolateSecondary(Brightness brightness) {
-    final lower = _pageOffset.floor().clamp(0, _slides.length - 1);
-    final upper = _pageOffset.ceil().clamp(0, _slides.length - 1);
+  Color _interpolateSecondary(List<_OnboardingSlide> slides, Brightness brightness) {
+    final lower = _pageOffset.floor().clamp(0, slides.length - 1);
+    final upper = _pageOffset.ceil().clamp(0, slides.length - 1);
     final t = (_pageOffset - lower).clamp(0.0, 1.0);
     return Color.lerp(
-      _slides[lower].secondaryFor(brightness),
-      _slides[upper].secondaryFor(brightness),
+      slides[lower].secondaryFor(brightness),
+      slides[upper].secondaryFor(brightness),
       t,
     )!;
   }
@@ -146,8 +148,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final colors = theme.colorScheme;
     final brightness = theme.brightness;
     final isDark = brightness == Brightness.dark;
-    final accent = _interpolateAccent(brightness);
-    final secondary = _interpolateSecondary(brightness);
+    final l10n = AppLocalizations.of(context);
+    final slides = _buildSlides(l10n);
+    final accent = _interpolateAccent(slides, brightness);
+    final secondary = _interpolateSecondary(slides, brightness);
 
     return Scaffold(
       body: Stack(
@@ -156,7 +160,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             accent: accent,
             secondary: secondary,
             isDark: isDark,
-            progress: _pageOffset / (_slides.length - 1),
+            progress: _pageOffset / (slides.length - 1),
           ),
           SafeArea(
             child: Center(
@@ -165,12 +169,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 child: Column(
                   children: [
                     Padding(
-                      padding: const EdgeInsets.fromLTRB(20, 12, 16, 4),
+                      padding: const EdgeInsets.fromLTRB(16, 12, 12, 4),
                       child: Row(
                         children: [
                           Container(
-                            width: 38,
-                            height: 38,
+                            width: 36,
+                            height: 36,
                             decoration: BoxDecoration(
                               gradient: LinearGradient(
                                 begin: Alignment.topLeft,
@@ -188,19 +192,25 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                             ),
                             child: Icon(
                               Icons.water_drop_rounded,
-                              size: 20,
+                              size: 19,
                               color: isDark ? const Color(0xFF0A1416) : Colors.white,
                             ),
                           ),
-                          const SizedBox(width: 10),
-                          Text(
-                            'RainWater',
-                            style: theme.textTheme.titleMedium?.copyWith(
-                              fontWeight: FontWeight.w800,
-                              letterSpacing: -0.3,
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              l10n.appName,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: theme.textTheme.titleMedium?.copyWith(
+                                fontWeight: FontWeight.w800,
+                                letterSpacing: -0.3,
+                              ),
                             ),
                           ),
-                          const Spacer(),
+                          const SizedBox(width: 6),
+                          const LanguageButton(),
+                          const SizedBox(width: 2),
                           AnimatedOpacity(
                             opacity: _isLastSlide ? 0.0 : 1.0,
                             duration: const Duration(milliseconds: 220),
@@ -211,14 +221,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                                 style: TextButton.styleFrom(
                                   foregroundColor: colors.onSurfaceVariant,
                                   padding: const EdgeInsets.symmetric(
-                                    horizontal: 16,
+                                    horizontal: 12,
                                     vertical: 10,
                                   ),
+                                  minimumSize: const Size(48, 40),
                                   shape: const StadiumBorder(),
                                 ),
-                                child: const Text(
-                                  'Skip',
-                                  style: TextStyle(fontWeight: FontWeight.w700),
+                                child: Text(
+                                  l10n.skip,
+                                  style: const TextStyle(fontWeight: FontWeight.w700),
                                 ),
                               ),
                             ),
@@ -230,12 +241,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       child: PageView.builder(
                         controller: _pageController,
                         physics: const BouncingScrollPhysics(),
-                        itemCount: _slides.length,
+                        itemCount: slides.length,
                         onPageChanged: (index) => setState(() => _currentPage = index),
                         itemBuilder: (context, index) {
                           final delta = (_pageOffset - index).clamp(-1.0, 1.0);
                           return _SlidePage(
-                            slide: _slides[index],
+                            slide: slides[index],
                             delta: delta,
                             isDark: isDark,
                           );
@@ -249,12 +260,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         children: [
                           Row(
                             mainAxisAlignment: MainAxisAlignment.center,
-                            children: List.generate(_slides.length, (index) {
+                            children: List.generate(slides.length, (index) {
                               final selected = index == _currentPage;
                               return Semantics(
                                 button: true,
                                 selected: selected,
-                                label: 'Slide ${index + 1} of ${_slides.length}',
+                                label: l10n.slideSemanticLabel(index + 1, slides.length),
                                 child: GestureDetector(
                                   onTap: () => _jumpToPage(index),
                                   behavior: HitTestBehavior.opaque,
@@ -329,36 +340,44 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                                     );
                                   },
                                   child: _isLastSlide
-                                      ? const Row(
-                                          key: ValueKey('get_started'),
+                                      ? Row(
+                                          key: ValueKey('get_started_${l10n.languageCode}'),
                                           mainAxisAlignment: MainAxisAlignment.center,
                                           children: [
-                                            Text(
-                                              'Get Started',
-                                              style: TextStyle(
-                                                fontSize: 16,
-                                                fontWeight: FontWeight.w800,
-                                                letterSpacing: 0.2,
+                                            Flexible(
+                                              child: Text(
+                                                l10n.getStarted,
+                                                maxLines: 1,
+                                                overflow: TextOverflow.ellipsis,
+                                                style: const TextStyle(
+                                                  fontSize: 16,
+                                                  fontWeight: FontWeight.w800,
+                                                  letterSpacing: 0.2,
+                                                ),
                                               ),
                                             ),
-                                            SizedBox(width: 8),
-                                            Icon(Icons.arrow_forward_rounded, size: 20),
+                                            const SizedBox(width: 8),
+                                            const Icon(Icons.arrow_forward_rounded, size: 20),
                                           ],
                                         )
-                                      : const Row(
-                                          key: ValueKey('next'),
+                                      : Row(
+                                          key: ValueKey('next_${l10n.languageCode}'),
                                           mainAxisAlignment: MainAxisAlignment.center,
                                           children: [
-                                            Text(
-                                              'Next',
-                                              style: TextStyle(
-                                                fontSize: 16,
-                                                fontWeight: FontWeight.w800,
-                                                letterSpacing: 0.2,
+                                            Flexible(
+                                              child: Text(
+                                                l10n.next,
+                                                maxLines: 1,
+                                                overflow: TextOverflow.ellipsis,
+                                                style: const TextStyle(
+                                                  fontSize: 16,
+                                                  fontWeight: FontWeight.w800,
+                                                  letterSpacing: 0.2,
+                                                ),
                                               ),
                                             ),
-                                            SizedBox(width: 8),
-                                            Icon(Icons.arrow_forward_rounded, size: 20),
+                                            const SizedBox(width: 8),
+                                            const Icon(Icons.arrow_forward_rounded, size: 20),
                                           ],
                                         ),
                                 ),

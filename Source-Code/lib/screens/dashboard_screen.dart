@@ -1,5 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/app_localizations.dart';
+import '../widgets/language_selector.dart';
+
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({super.key, required this.onCalculate});
 
@@ -8,13 +11,35 @@ class DashboardScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
+    final l10n = AppLocalizations.of(context);
+
     return SafeArea(
       child: ListView(
         padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
         children: [
-          Text('RainWater', style: Theme.of(context).textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w800)),
-          const SizedBox(height: 4),
-          Text('Collection planner', style: Theme.of(context).textTheme.titleMedium?.copyWith(color: colors.onSurfaceVariant)),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      l10n.appName,
+                      style: Theme.of(context).textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w800),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      l10n.collectionPlanner,
+                      style: Theme.of(context).textTheme.titleMedium?.copyWith(color: colors.onSurfaceVariant),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 12),
+              const LanguageButton(),
+            ],
+          ),
           const SizedBox(height: 24),
           Container(
             padding: const EdgeInsets.all(22),
@@ -25,15 +50,21 @@ class DashboardScreen extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text('READY TO PLAN?', style: TextStyle(color: Colors.white70, fontWeight: FontWeight.w700)),
+                Text(
+                  l10n.readyToPlan,
+                  style: const TextStyle(color: Colors.white70, fontWeight: FontWeight.w700),
+                ),
                 const SizedBox(height: 8),
-                const Text('Estimate your rainwater potential', style: TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
+                Text(
+                  l10n.estimatePotential,
+                  style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800),
+                ),
                 const SizedBox(height: 18),
                 FilledButton.icon(
                   onPressed: onCalculate,
                   style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: colors.primary),
                   icon: const Icon(Icons.calculate),
-                  label: const Text('Start calculation'),
+                  label: Text(l10n.startCalculation),
                 ),
               ],
             ),
