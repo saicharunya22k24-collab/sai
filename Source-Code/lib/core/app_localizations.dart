@@ -159,6 +159,48 @@ class AppLocalizations {
   String get searchLanguageHint => _s.searchLanguageHint;
   String get noLanguagesFound => _s.noLanguagesFound;
   String get languageUpdatedPrefix => _s.languageUpdatedPrefix;
+
+  // Premium subscription
+  String get premiumTitle => _s.premiumTitle;
+  String get premiumBannerTitle => _s.premiumBannerTitle;
+  String get premiumBannerSubtitle => _s.premiumBannerSubtitle;
+  String get premiumActiveBadge => _s.premiumActiveBadge;
+  String get premiumHeroTitle => _s.premiumHeroTitle;
+  String get premiumHeroSubtitle => _s.premiumHeroSubtitle;
+  String get monthlyPlan => _s.monthlyPlan;
+  String get yearlyPlan => _s.yearlyPlan;
+  String get perMonth => _s.perMonth;
+  String get perYear => _s.perYear;
+  String get billedMonthly => _s.billedMonthly;
+  String get billedYearly => _s.billedYearly;
+  String get bestValueSave => _s.bestValueSave;
+  String get includedTitle => _s.includedTitle;
+  String get featureUnlimited => _s.featureUnlimited;
+  String get featureExport => _s.featureExport;
+  String get featureAnalytics => _s.featureAnalytics;
+  String get featureMultiRoof => _s.featureMultiRoof;
+  String get featureAdFree => _s.featureAdFree;
+  String get subscribeNow => _s.subscribeNow;
+  String get currentPlan => _s.currentPlan;
+  String get restorePurchase => _s.restorePurchase;
+  String get purchaseRestored => _s.purchaseRestored;
+  String get noActivePurchaseFound => _s.noActivePurchaseFound;
+  String get cancelSubscription => _s.cancelSubscription;
+  String get cancelConfirmTitle => _s.cancelConfirmTitle;
+  String get cancelConfirmBody => _s.cancelConfirmBody;
+  String get keepPlan => _s.keepPlan;
+  String get confirmCancel => _s.confirmCancel;
+  String get subscriptionCanceled => _s.subscriptionCanceled;
+  String get checkoutTitle => _s.checkoutTitle;
+  String get paymentMethodLabel => _s.paymentMethodLabel;
+  String get demoCheckoutNote => _s.demoCheckoutNote;
+  String get confirmPurchase => _s.confirmPurchase;
+  String get purchaseSuccessTitle => _s.purchaseSuccessTitle;
+  String get purchaseSuccessBody => _s.purchaseSuccessBody;
+  String get transactionIdLabel => _s.transactionIdLabel;
+  String get validUntilLabel => _s.validUntilLabel;
+  String get done => _s.done;
+  String get planActiveMessage => _s.planActiveMessage;
 }
 
 class _LocalizedStrings {
@@ -204,6 +246,46 @@ class _LocalizedStrings {
     required this.searchLanguageHint,
     required this.noLanguagesFound,
     required this.languageUpdatedPrefix,
+    required this.premiumTitle,
+    required this.premiumBannerTitle,
+    required this.premiumBannerSubtitle,
+    required this.premiumActiveBadge,
+    required this.premiumHeroTitle,
+    required this.premiumHeroSubtitle,
+    required this.monthlyPlan,
+    required this.yearlyPlan,
+    required this.perMonth,
+    required this.perYear,
+    required this.billedMonthly,
+    required this.billedYearly,
+    required this.bestValueSave,
+    required this.includedTitle,
+    required this.featureUnlimited,
+    required this.featureExport,
+    required this.featureAnalytics,
+    required this.featureMultiRoof,
+    required this.featureAdFree,
+    required this.subscribeNow,
+    required this.currentPlan,
+    required this.restorePurchase,
+    required this.purchaseRestored,
+    required this.noActivePurchaseFound,
+    required this.cancelSubscription,
+    required this.cancelConfirmTitle,
+    required this.cancelConfirmBody,
+    required this.keepPlan,
+    required this.confirmCancel,
+    required this.subscriptionCanceled,
+    required this.checkoutTitle,
+    required this.paymentMethodLabel,
+    required this.demoCheckoutNote,
+    required this.confirmPurchase,
+    required this.purchaseSuccessTitle,
+    required this.purchaseSuccessBody,
+    required this.transactionIdLabel,
+    required this.validUntilLabel,
+    required this.done,
+    required this.planActiveMessage,
   });
 
   final String appTitle;
@@ -251,6 +333,47 @@ class _LocalizedStrings {
   final String searchLanguageHint;
   final String noLanguagesFound;
   final String languageUpdatedPrefix;
+
+  final String premiumTitle;
+  final String premiumBannerTitle;
+  final String premiumBannerSubtitle;
+  final String premiumActiveBadge;
+  final String premiumHeroTitle;
+  final String premiumHeroSubtitle;
+  final String monthlyPlan;
+  final String yearlyPlan;
+  final String perMonth;
+  final String perYear;
+  final String billedMonthly;
+  final String billedYearly;
+  final String bestValueSave;
+  final String includedTitle;
+  final String featureUnlimited;
+  final String featureExport;
+  final String featureAnalytics;
+  final String featureMultiRoof;
+  final String featureAdFree;
+  final String subscribeNow;
+  final String currentPlan;
+  final String restorePurchase;
+  final String purchaseRestored;
+  final String noActivePurchaseFound;
+  final String cancelSubscription;
+  final String cancelConfirmTitle;
+  final String cancelConfirmBody;
+  final String keepPlan;
+  final String confirmCancel;
+  final String subscriptionCanceled;
+  final String checkoutTitle;
+  final String paymentMethodLabel;
+  final String demoCheckoutNote;
+  final String confirmPurchase;
+  final String purchaseSuccessTitle;
+  final String purchaseSuccessBody;
+  final String transactionIdLabel;
+  final String validUntilLabel;
+  final String done;
+  final String planActiveMessage;
 }
 
 const Map<String, _LocalizedStrings> _translations = {
@@ -308,6 +431,47 @@ const _enStrings = _LocalizedStrings(
   searchLanguageHint: 'Search language...',
   noLanguagesFound: 'No matching languages found',
   languageUpdatedPrefix: 'Language set to',
+  premiumTitle: 'RainWater Pro',
+  premiumBannerTitle: 'Upgrade to Pro',
+  premiumBannerSubtitle: 'Monthly & yearly plans with smart reports',
+  premiumActiveBadge: 'PRO ACTIVE',
+  premiumHeroTitle: 'Unlock Full\nHarvesting Power',
+  premiumHeroSubtitle:
+      'Get unlimited saved plans, PDF & CSV exports, and deeper rainfall insights.',
+  monthlyPlan: 'Monthly',
+  yearlyPlan: 'Yearly',
+  perMonth: '/ mo',
+  perYear: '/ yr',
+  billedMonthly: 'Flexible monthly billing',
+  billedYearly: r'$3.33/mo billed annually',
+  bestValueSave: 'BEST VALUE • SAVE 33%',
+  includedTitle: 'Everything included in Pro',
+  featureUnlimited: 'Unlimited saved calculations & history',
+  featureExport: 'Export PDF & CSV water reports',
+  featureAnalytics: 'Advanced rainfall & tank sizing insights',
+  featureMultiRoof: 'Multi-roof comparison workspace',
+  featureAdFree: 'Ad-free experience & priority updates',
+  subscribeNow: 'Subscribe Now',
+  currentPlan: 'Current Plan',
+  restorePurchase: 'Restore Purchase',
+  purchaseRestored: 'Active subscription restored.',
+  noActivePurchaseFound: 'No active subscription found on this device.',
+  cancelSubscription: 'Cancel Subscription',
+  cancelConfirmTitle: 'Cancel Pro subscription?',
+  cancelConfirmBody: 'You can re-subscribe to Monthly or Yearly at any time.',
+  keepPlan: 'Keep Plan',
+  confirmCancel: 'Cancel Plan',
+  subscriptionCanceled: 'Subscription canceled.',
+  checkoutTitle: 'Confirm Subscription',
+  paymentMethodLabel: 'Payment method',
+  demoCheckoutNote: 'Demo checkout — stored locally, no real charge.',
+  confirmPurchase: 'Confirm Purchase',
+  purchaseSuccessTitle: 'Welcome to Pro!',
+  purchaseSuccessBody: 'Your RainWater Pro subscription is now active.',
+  transactionIdLabel: 'Transaction ID',
+  validUntilLabel: 'Valid until',
+  done: 'Done',
+  planActiveMessage: 'You are currently subscribed to this plan.',
 );
 
 const _taStrings = _LocalizedStrings(
@@ -355,6 +519,47 @@ const _taStrings = _LocalizedStrings(
   searchLanguageHint: 'மொழியைத் தேடுங்கள்...',
   noLanguagesFound: 'பொருத்தமான மொழி கிடைக்கவில்லை',
   languageUpdatedPrefix: 'மொழி மாற்றப்பட்டது:',
+  premiumTitle: 'மழைநீர் ப்ரோ',
+  premiumBannerTitle: 'ப்ரோவிற்கு மேம்படுத்துக',
+  premiumBannerSubtitle: 'மாதாந்திர & வருடாந்திர திட்டங்கள்',
+  premiumActiveBadge: 'ப்ரோ செயலில்',
+  premiumHeroTitle: 'முழு சேகரிப்புத்\nதிறனைத் திறக்கவும்',
+  premiumHeroSubtitle:
+      'வரம்பற்ற சேமித்த திட்டங்கள், PDF & CSV அறிக்கைகள் மற்றும் ஆழமான மழை பகுப்பாய்வு.',
+  monthlyPlan: 'மாதாந்திரம்',
+  yearlyPlan: 'வருடாந்திரம்',
+  perMonth: '/ மாதம்',
+  perYear: '/ ஆண்டு',
+  billedMonthly: 'நெகிழ்வான மாதாந்திர கட்டணம்',
+  billedYearly: r'$3.33/மாதம் வருடாந்திர கட்டணம்',
+  bestValueSave: 'சிறந்த மதிப்பு • 33% சேமிப்பு',
+  includedTitle: 'ப்ரோவில் உள்ள வசதிகள்',
+  featureUnlimited: 'வரம்பற்ற கணக்கீடுகள் & வரலாறு',
+  featureExport: 'PDF & CSV நீர் அறிக்கைகள் ஏற்றுமதி',
+  featureAnalytics: 'மேம்பட்ட மழை & தொட்டி பகுப்பாய்வு',
+  featureMultiRoof: 'பல கூரை ஒப்பீட்டு வசதி',
+  featureAdFree: 'விளம்பரமற்ற அனுபவம் & முன்னுரிமை புதுப்பிப்புகள்',
+  subscribeNow: 'இப்போது சந்தா சேருங்கள்',
+  currentPlan: 'தற்போதைய திட்டம்',
+  restorePurchase: 'கொள்முதலை மீட்டெடு',
+  purchaseRestored: 'செயலில் உள்ள சந்தா மீட்டெடுக்கப்பட்டது.',
+  noActivePurchaseFound: 'செயலில் உள்ள சந்தா எதுவும் இல்லை.',
+  cancelSubscription: 'சந்தாவை ரத்து செய்',
+  cancelConfirmTitle: 'ப்ரோ சந்தாவை ரத்து செய்யவா?',
+  cancelConfirmBody: 'நீங்கள் எப்போது வேண்டுமானாலும் மீண்டும் சந்தா சேரலாம்.',
+  keepPlan: 'திட்டத்தை வைத்திரு',
+  confirmCancel: 'ரத்து செய்',
+  subscriptionCanceled: 'சந்தா ரத்து செய்யப்பட்டது.',
+  checkoutTitle: 'சந்தாவை உறுதிசெய்யவும்',
+  paymentMethodLabel: 'கட்டண முறை',
+  demoCheckoutNote: 'டெமோ கட்டணம் — உள்ளூரில் சேமிக்கப்படும், உண்மையான கட்டணம் இல்லை.',
+  confirmPurchase: 'கொள்முதலை உறுதிசெய்',
+  purchaseSuccessTitle: 'ப்ரோவிற்கு வரவேற்கிறோம்!',
+  purchaseSuccessBody: 'உங்கள் மழைநீர் ப்ரோ சந்தா இப்போது செயலில் உள்ளது.',
+  transactionIdLabel: 'பரிவர்த்தனை எண்',
+  validUntilLabel: 'செல்லுபடியாகும் தேதி',
+  done: 'முடிந்தது',
+  planActiveMessage: 'நீங்கள் தற்போது இந்த திட்டத்தில் உள்ளீர்கள்.',
 );
 
 const _hiStrings = _LocalizedStrings(
@@ -402,6 +607,47 @@ const _hiStrings = _LocalizedStrings(
   searchLanguageHint: 'भाषा खोजें...',
   noLanguagesFound: 'कोई मिलती भाषा नहीं मिली',
   languageUpdatedPrefix: 'भाषा सेट की गई:',
+  premiumTitle: 'रेनवॉटर प्रो',
+  premiumBannerTitle: 'प्रो में अपग्रेड करें',
+  premiumBannerSubtitle: 'मासिक और वार्षिक प्लान उपलब्ध',
+  premiumActiveBadge: 'प्रो सक्रिय',
+  premiumHeroTitle: 'पूरी जल संचयन\nशक्ति अनलॉक करें',
+  premiumHeroSubtitle:
+      'असीमित सहेजे गए प्लान, PDF व CSV रिपोर्ट और उन्नत वर्षा विश्लेषण पाएं।',
+  monthlyPlan: 'मासिक',
+  yearlyPlan: 'वार्षिक',
+  perMonth: '/ माह',
+  perYear: '/ वर्ष',
+  billedMonthly: 'लचीला मासिक बिलिंग',
+  billedYearly: r'$3.33/माह वार्षिक बिलिंग',
+  bestValueSave: 'सर्वोत्तम मूल्य • 33% बचत',
+  includedTitle: 'प्रो में क्या शामिल है',
+  featureUnlimited: 'असीमित सहेजी गई गणनाएँ और इतिहास',
+  featureExport: 'PDF और CSV रिपोर्ट एक्सपोर्ट करें',
+  featureAnalytics: 'उन्नत वर्षा और टैंक आकार सुझाव',
+  featureMultiRoof: 'मल्टी-रूफ़ तुलना सुविधा',
+  featureAdFree: 'विज्ञापन-मुक्त अनुभव और तेज़ अपडेट',
+  subscribeNow: 'अभी सब्सक्राइब करें',
+  currentPlan: 'वर्तमान प्लान',
+  restorePurchase: 'खरीदारी पुनर्स्थापित करें',
+  purchaseRestored: 'सक्रिय सदस्यता पुनर्स्थापित हो गई।',
+  noActivePurchaseFound: 'इस डिवाइस पर कोई सक्रिय सदस्यता नहीं मिली।',
+  cancelSubscription: 'सदस्यता रद्द करें',
+  cancelConfirmTitle: 'प्रो सदस्यता रद्द करें?',
+  cancelConfirmBody: 'आप कभी भी मासिक या वार्षिक प्लान फिर से चुन सकते हैं।',
+  keepPlan: 'प्लान जारी रखें',
+  confirmCancel: 'रद्द करें',
+  subscriptionCanceled: 'सदस्यता रद्द कर दी गई।',
+  checkoutTitle: 'सदस्यता की पुष्टि करें',
+  paymentMethodLabel: 'भुगतान विधि',
+  demoCheckoutNote: 'डेमो चेकआउट — लोकल रूप से सहेजा गया, कोई वास्तविक शुल्क नहीं।',
+  confirmPurchase: 'खरीदारी की पुष्टि करें',
+  purchaseSuccessTitle: 'प्रो में आपका स्वागत है!',
+  purchaseSuccessBody: 'आपकी रेनवॉटर प्रो सदस्यता अब सक्रिय है।',
+  transactionIdLabel: 'लेनदेन आईडी',
+  validUntilLabel: 'वैधता तिथि',
+  done: 'पूर्ण',
+  planActiveMessage: 'आप वर्तमान में इस प्लान के सदस्य हैं।',
 );
 
 const _teStrings = _LocalizedStrings(
@@ -449,6 +695,47 @@ const _teStrings = _LocalizedStrings(
   searchLanguageHint: 'భాషను వెతకండి...',
   noLanguagesFound: 'భాషలు ఏవీ కనుగొనబడలేదు',
   languageUpdatedPrefix: 'భాష మార్చబడింది:',
+  premiumTitle: 'రెయిన్‌వాటర్ ప్రో',
+  premiumBannerTitle: 'ప్రోకు అప్‌గ్రేడ్ చేయండి',
+  premiumBannerSubtitle: 'నెలవారీ & వార్షిక ప్లాన్‌లు',
+  premiumActiveBadge: 'ప్రో యాక్టివ్',
+  premiumHeroTitle: 'పూర్తి సేకరణ\nసామర్థ్యాన్ని అన్‌లాక్ చేయండి',
+  premiumHeroSubtitle:
+      'అపరిమిత లెక్కలు, PDF & CSV రిపోర్టులు మరియు లోతైన వర్షపు విశ్లేషణ పొందండి.',
+  monthlyPlan: 'నెలవారీ',
+  yearlyPlan: 'వార్షిక',
+  perMonth: '/ నెల',
+  perYear: '/ సం.',
+  billedMonthly: 'సరళమైన నెలవారీ బిల్లింగ్',
+  billedYearly: r'$3.33/నెల వార్షిక బిల్లింగ్',
+  bestValueSave: 'ఉత్తమ విలువ • 33% ఆదా',
+  includedTitle: 'ప్రోలో లభించేవి',
+  featureUnlimited: 'అపరిమిత లెక్కలు & చరిత్ర',
+  featureExport: 'PDF & CSV రిపోర్ట్ ఎగుమతి',
+  featureAnalytics: 'అధునాతన వర్షపు & ట్యాంక్ విశ్లేషణ',
+  featureMultiRoof: 'మల్టీ-రూఫ్ పోలిక',
+  featureAdFree: 'ప్రకటనలు లేని అనుభవం',
+  subscribeNow: 'ఇప్పుడే సబ్‌స్క్రైబ్ చేయండి',
+  currentPlan: 'ప్రస్తుత ప్లాన్',
+  restorePurchase: 'కొనుగోలును పునరుద్ధరించండి',
+  purchaseRestored: 'యాక్టివ్ సబ్‌స్క్రిప్షన్ పునరుద్ధరించబడింది.',
+  noActivePurchaseFound: 'యాక్టివ్ సబ్‌స్క్రిప్షన్ కనుగొనబడలేదు.',
+  cancelSubscription: 'సబ్‌స్క్రిప్షన్ రద్దు చేయండి',
+  cancelConfirmTitle: 'ప్రో సబ్‌స్క్రిప్షన్ రద్దు చేయాలా?',
+  cancelConfirmBody: 'మీరు ఎప్పుడైనా మళ్లీ సబ్‌స్క్రైబ్ చేయవచ్చు.',
+  keepPlan: 'ప్లాన్ ఉంచండి',
+  confirmCancel: 'రద్దు చేయండి',
+  subscriptionCanceled: 'సబ్‌స్క్రిప్షన్ రద్దు చేయబడింది.',
+  checkoutTitle: 'సబ్‌స్క్రిప్షన్ నిర్ధారించండి',
+  paymentMethodLabel: 'చెల్లింపు విధానం',
+  demoCheckoutNote: 'డెమో చెకౌట్ — నిజమైన ఛార్జీ ఉండదు.',
+  confirmPurchase: 'కొనుగోలును నిర్ధారించండి',
+  purchaseSuccessTitle: 'ప్రోకు స్వాగతం!',
+  purchaseSuccessBody: 'మీ రెయిన్‌వాటర్ ప్రో సబ్‌స్క్రిప్షన్ యాక్టివ్ అయ్యింది.',
+  transactionIdLabel: 'లావాదేవీ ఐడీ',
+  validUntilLabel: 'చెల్లుబాటు తేదీ',
+  done: 'పూర్తి',
+  planActiveMessage: 'మీరు ప్రస్తుతం ఈ ప్లాన్‌లో ఉన్నారు.',
 );
 
 const _mlStrings = _LocalizedStrings(
@@ -496,6 +783,47 @@ const _mlStrings = _LocalizedStrings(
   searchLanguageHint: 'ഭാഷ തിരയുക...',
   noLanguagesFound: 'ഭാഷകളൊന്നും കണ്ടെത്തിയില്ല',
   languageUpdatedPrefix: 'ഭാഷ മാറ്റി:',
+  premiumTitle: 'റെയിൻവാട്ടർ പ്രോ',
+  premiumBannerTitle: 'പ്രോയിലേക്ക് അപ്ഗ്രേഡ് ചെയ്യൂ',
+  premiumBannerSubtitle: 'പ്രതിമാസ, വാർഷിക പ്ലാനുകൾ',
+  premiumActiveBadge: 'പ്രോ സജീവം',
+  premiumHeroTitle: 'പൂർണ്ണ സംഭരണ\nശേഷി തുറക്കൂ',
+  premiumHeroSubtitle:
+      'പരിധിയില്ലാത്ത കണക്കുകളും PDF/CSV റിപ്പോർട്ടുകളും മഴ വിശകലനവും നേടൂ.',
+  monthlyPlan: 'പ്രതിമാസം',
+  yearlyPlan: 'വാർഷികം',
+  perMonth: '/ മാസം',
+  perYear: '/ വർഷം',
+  billedMonthly: 'ലളിതമായ പ്രതിമാസ ബില്ലിംഗ്',
+  billedYearly: r'$3.33/മാസം വാർഷിക ബില്ലിംഗ്',
+  bestValueSave: 'മികച്ച മൂല്യം • 33% ലാഭം',
+  includedTitle: 'പ്രോയിൽ ഉൾപ്പെടുന്നവ',
+  featureUnlimited: 'പരിധിയില്ലാത്ത കണക്കുകൂട്ടലുകളും ചരിത്രവും',
+  featureExport: 'PDF & CSV റിപ്പോർട്ട് കയറ്റുമതി',
+  featureAnalytics: 'വിപുലമായ മഴ & ടാങ്ക് വിശകലനം',
+  featureMultiRoof: 'മൾട്ടി-റൂഫ് താരതമ്യം',
+  featureAdFree: 'പരസ്യങ്ങളില്ലാത്ത അനുഭവം',
+  subscribeNow: 'ഇപ്പോൾ സബ്സ്ക്രൈബ് ചെയ്യൂ',
+  currentPlan: 'നിലവിലെ പ്ലാൻ',
+  restorePurchase: 'വാങ്ങൽ പുനഃസ്ഥാപിക്കൂ',
+  purchaseRestored: 'സജീവ സബ്സ്ക്രിപ്ഷൻ പുനഃസ്ഥാപിച്ചു.',
+  noActivePurchaseFound: 'സജീവ സബ്സ്ക്രിപ്ഷൻ കണ്ടെത്തിയില്ല.',
+  cancelSubscription: 'സബ്സ്ക്രിപ്ഷൻ റദ്ദാക്കുക',
+  cancelConfirmTitle: 'പ്രോ സബ്സ്ക്രിപ്ഷൻ റദ്ദാക്കണോ?',
+  cancelConfirmBody: 'എപ്പോൾ വേണമെങ്കിലും വീണ്ടും സബ്സ്ക്രൈബ് ചെയ്യാം.',
+  keepPlan: 'പ്ലാൻ തുടരുക',
+  confirmCancel: 'റദ്ദാക്കുക',
+  subscriptionCanceled: 'സബ്സ്ക്രിപ്ഷൻ റദ്ദാക്കി.',
+  checkoutTitle: 'സബ്സ്ക്രിപ്ഷൻ സ്ഥിരീകരിക്കുക',
+  paymentMethodLabel: 'പേയ്മെന്റ് രീതി',
+  demoCheckoutNote: 'ഡെമോ ചെക്കൗട്ട് — യഥാർത്ഥ ചാർജ് ഇല്ല.',
+  confirmPurchase: 'വാങ്ങൽ സ്ഥിരീകരിക്കുക',
+  purchaseSuccessTitle: 'പ്രോയിലേക്ക് സ്വാഗതം!',
+  purchaseSuccessBody: 'നിങ്ങളുടെ റെയിൻവാട്ടർ പ്രോ സബ്സ്ക്രിപ്ഷൻ സജീവമായി.',
+  transactionIdLabel: 'ഇടപാട് ഐഡി',
+  validUntilLabel: 'കാലാവധി',
+  done: 'ശരി',
+  planActiveMessage: 'നിങ്ങൾ ഇപ്പോൾ ഈ പ്ലാനിലാണ്.',
 );
 
 const _knStrings = _LocalizedStrings(
@@ -543,6 +871,47 @@ const _knStrings = _LocalizedStrings(
   searchLanguageHint: 'ಭಾಷೆ ಹುಡುಕಿ...',
   noLanguagesFound: 'ಯಾವುದೇ ಭಾಷೆ ಕಂಡುಬಂದಿಲ್ಲ',
   languageUpdatedPrefix: 'ಭಾಷೆ ಹೊಂದಿಸಲಾಗಿದೆ:',
+  premiumTitle: 'ರೈನ್‌ವಾಟರ್ ಪ್ರೊ',
+  premiumBannerTitle: 'ಪ್ರೊಗೆ ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ',
+  premiumBannerSubtitle: 'ಮಾಸಿಕ ಮತ್ತು ವಾರ್ಷಿಕ ಯೋಜನೆಗಳು',
+  premiumActiveBadge: 'ಪ್ರೊ ಸಕ್ರಿಯ',
+  premiumHeroTitle: 'ಸಂಪೂರ್ಣ ಸಂಗ್ರಹ\nಸಾಮರ್ಥ್ಯ ಪಡೆಯಿರಿ',
+  premiumHeroSubtitle:
+      'ಅನಿಯಮಿತ ಲೆಕ್ಕಾಚಾರಗಳು, PDF/CSV ವರದಿಗಳು ಮತ್ತು ಆಳವಾದ ಮಳೆ ವಿಶ್ಲೇಷಣೆ ಪಡೆಯಿರಿ.',
+  monthlyPlan: 'ಮಾಸಿಕ',
+  yearlyPlan: 'ವಾರ್ಷಿಕ',
+  perMonth: '/ ತಿಂಗಳು',
+  perYear: '/ ವರ್ಷ',
+  billedMonthly: 'ಸರಳ ಮಾಸಿಕ ಬಿಲ್ಲಿಂಗ್',
+  billedYearly: r'$3.33/ತಿಂಗಳು ವಾರ್ಷಿಕ ಬಿಲ್ಲಿಂಗ್',
+  bestValueSave: 'ಉತ್ತಮ ಮೌಲ್ಯ • 33% ಉಳಿತಾಯ',
+  includedTitle: 'ಪ್ರೊನಲ್ಲಿ ಸೇರಿರುವುದು',
+  featureUnlimited: 'ಅನಿಯಮಿತ ಲೆಕ್ಕಾಚಾರಗಳು & ಇತಿಹಾಸ',
+  featureExport: 'PDF & CSV ವರದಿ ರಫ್ತು',
+  featureAnalytics: 'ಉನ್ನತ ಮಳೆ & ಟ್ಯಾಂಕ್ ವಿಶ್ಲೇಷಣೆ',
+  featureMultiRoof: 'ಬಹು-ಛಾವಣಿ ಹೋಲಿಕೆ',
+  featureAdFree: 'ಜಾಹೀರಾತು ರಹಿತ ಅನುಭವ',
+  subscribeNow: 'ಈಗ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ',
+  currentPlan: 'ಪ್ರಸ್ತುತ ಯೋಜನೆ',
+  restorePurchase: 'ಖರೀದಿ ಮರುಸ್ಥಾಪಿಸಿ',
+  purchaseRestored: 'ಸಕ್ರಿಯ ಚಂದಾದಾರಿಕೆ ಮರುಸ್ಥಾಪಿಸಲಾಯಿತು.',
+  noActivePurchaseFound: 'ಸಕ್ರಿಯ ಚಂದಾದಾರಿಕೆ ಕಂಡುಬಂದಿಲ್ಲ.',
+  cancelSubscription: 'ಚಂದಾದಾರಿಕೆ ರದ್ದುಗೊಳಿಸಿ',
+  cancelConfirmTitle: 'ಪ್ರೊ ಚಂದಾದಾರಿಕೆ ರದ್ದುಗೊಳಿಸುವುದೇ?',
+  cancelConfirmBody: 'ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಮತ್ತೆ ಚಂದಾದಾರರಾಗಬಹುದು.',
+  keepPlan: 'ಯೋಜನೆ ಇರಿಸಿ',
+  confirmCancel: 'ರದ್ದುಗೊಳಿಸಿ',
+  subscriptionCanceled: 'ಚಂದಾದಾರಿಕೆ ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ.',
+  checkoutTitle: 'ಚಂದಾದಾರಿಕೆ ದೃಢೀಕರಿಸಿ',
+  paymentMethodLabel: 'ಪಾವತಿ ವಿಧಾನ',
+  demoCheckoutNote: 'ಡೆಮೊ ಚೆಕ್‌ಔಟ್ — ನಿಜವಾದ ಶುಲ್ಕ ಇಲ್ಲ.',
+  confirmPurchase: 'ಖರೀದಿ ದೃಢೀಕರಿಸಿ',
+  purchaseSuccessTitle: 'ಪ್ರೊಗೆ ಸ್ವಾಗತ!',
+  purchaseSuccessBody: 'ನಿಮ್ಮ ರೈನ್‌ವಾಟರ್ ಪ್ರೊ ಚಂದಾದಾರಿಕೆ ಸಕ್ರಿಯವಾಗಿದೆ.',
+  transactionIdLabel: 'ವಹಿವಾಟು ಐಡಿ',
+  validUntilLabel: 'ಮಾನ್ಯತೆ ದಿನಾಂಕ',
+  done: 'ಮುಗಿಯಿತು',
+  planActiveMessage: 'ನೀವು ಪ್ರಸ್ತುತ ಈ ಯೋಜನೆಯಲ್ಲಿದ್ದೀರಿ.',
 );
 
 const _esStrings = _LocalizedStrings(
@@ -590,4 +959,45 @@ const _esStrings = _LocalizedStrings(
   searchLanguageHint: 'Buscar idioma...',
   noLanguagesFound: 'No se encontraron idiomas',
   languageUpdatedPrefix: 'Idioma cambiado a',
+  premiumTitle: 'RainWater Pro',
+  premiumBannerTitle: 'Mejora a Pro',
+  premiumBannerSubtitle: 'Planes mensuales y anuales',
+  premiumActiveBadge: 'PRO ACTIVO',
+  premiumHeroTitle: 'Desbloquea Todo\nel Potencial',
+  premiumHeroSubtitle:
+      'Obtén planes ilimitados, reportes PDF/CSV y análisis avanzados de lluvia.',
+  monthlyPlan: 'Mensual',
+  yearlyPlan: 'Anual',
+  perMonth: '/ mes',
+  perYear: '/ año',
+  billedMonthly: 'Facturación mensual flexible',
+  billedYearly: r'$3.33/mes facturado anualmente',
+  bestValueSave: 'MEJOR VALOR • AHORRA 33%',
+  includedTitle: 'Todo lo incluido en Pro',
+  featureUnlimited: 'Cálculos e historial ilimitados',
+  featureExport: 'Exportar reportes en PDF y CSV',
+  featureAnalytics: 'Análisis avanzado de lluvia y tanques',
+  featureMultiRoof: 'Comparación de múltiples techos',
+  featureAdFree: 'Sin anuncios y soporte prioritario',
+  subscribeNow: 'Suscribirse ahora',
+  currentPlan: 'Plan actual',
+  restorePurchase: 'Restaurar compra',
+  purchaseRestored: 'Suscripción activa restaurada.',
+  noActivePurchaseFound: 'No se encontró una suscripción activa.',
+  cancelSubscription: 'Cancelar suscripción',
+  cancelConfirmTitle: '¿Cancelar suscripción Pro?',
+  cancelConfirmBody: 'Puedes volver a suscribirte en cualquier momento.',
+  keepPlan: 'Mantener plan',
+  confirmCancel: 'Cancelar plan',
+  subscriptionCanceled: 'Suscripción cancelada.',
+  checkoutTitle: 'Confirmar suscripción',
+  paymentMethodLabel: 'Método de pago',
+  demoCheckoutNote: 'Pago demo — guardado localmente, sin cargo real.',
+  confirmPurchase: 'Confirmar compra',
+  purchaseSuccessTitle: '¡Bienvenido a Pro!',
+  purchaseSuccessBody: 'Tu suscripción a RainWater Pro está activa.',
+  transactionIdLabel: 'ID de transacción',
+  validUntilLabel: 'Válido hasta',
+  done: 'Listo',
+  planActiveMessage: 'Ya tienes este plan activo.',
 );
