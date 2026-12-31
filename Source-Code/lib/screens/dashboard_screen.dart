@@ -2,13 +2,20 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/app_localizations.dart';
 import '../providers/subscription_controller.dart';
+import '../providers/user_profile_controller.dart';
 import '../widgets/language_selector.dart';
+import '../widgets/profile_avatar.dart';
 import 'premium_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
-  const DashboardScreen({super.key, required this.onCalculate});
+  const DashboardScreen({
+    super.key,
+    required this.onCalculate,
+    this.onOpenWelcome,
+  });
 
   final VoidCallback onCalculate;
+  final VoidCallback? onOpenWelcome;
 
   @override
   Widget build(BuildContext context) {
@@ -17,6 +24,7 @@ class DashboardScreen extends StatelessWidget {
     final isDark = theme.brightness == Brightness.dark;
     final l10n = AppLocalizations.of(context);
     final subscription = SubscriptionScope.maybeOf(context);
+    final profile = UserProfileScope.maybeOf(context)?.profile ?? const UserProfile();
     final isPremium = subscription?.isPremium ?? false;
     final gold = isDark ? const Color(0xFFF4C152) : const Color(0xFFD08D1A);
 
@@ -25,7 +33,7 @@ class DashboardScreen extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
         children: [
           Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Expanded(
                 child: Column(
@@ -43,8 +51,21 @@ class DashboardScreen extends StatelessWidget {
                   ],
                 ),
               ),
-              const SizedBox(width: 12),
+              const SizedBox(width: 10),
               const LanguageButton(),
+              const SizedBox(width: 8),
+              Semantics(
+                button: true,
+                label: '${l10n.editProfile}: ${profile.displayName}',
+                child: GestureDetector(
+                  onTap: onOpenWelcome,
+                  child: ProfileAvatar(
+                    profile: profile,
+                    size: 36,
+                    isPremium: isPremium,
+                  ),
+                ),
+              ),
             ],
           ),
           const SizedBox(height: 24),

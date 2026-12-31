@@ -45,21 +45,25 @@ void main() {
     expect(completed, isTrue);
   });
 
-  testWidgets('Skip completes onboarding and transitions to main app', (tester) async {
+  testWidgets('Skip completes onboarding and transitions to welcome then main app', (tester) async {
     await tester.pumpWidget(const RainWaterApp());
     expect(find.text('HARVEST SMARTER'), findsOneWidget);
 
     await tester.tap(find.text('Skip'));
     await tester.pumpAndSettle();
 
-    expect(find.text('Collection planner'), findsOneWidget);
-    expect(find.text('Calculate'), findsOneWidget);
-
+    expect(find.text('Continue to Dashboard'), findsOneWidget);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getBool(OnboardingScreen.storageKey), isTrue);
+
+    await tester.tap(find.text('Continue to Dashboard'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Collection planner'), findsOneWidget);
+    expect(find.text('Calculate'), findsOneWidget);
   });
 
-  testWidgets('Get Started on final slide transitions to main app', (tester) async {
+  testWidgets('Get Started on final slide transitions to welcome then main app', (tester) async {
     await tester.pumpWidget(const RainWaterApp());
 
     await tester.tap(find.text('Next'));
@@ -69,9 +73,14 @@ void main() {
     await tester.tap(find.text('Get Started'));
     await tester.pumpAndSettle();
 
-    expect(find.text('Collection planner'), findsOneWidget);
+    expect(find.text('Continue to Dashboard'), findsOneWidget);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getBool(OnboardingScreen.storageKey), isTrue);
+
+    await tester.tap(find.text('Continue to Dashboard'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Collection planner'), findsOneWidget);
   });
 
   testWidgets('Supports swipe navigation between slides', (tester) async {

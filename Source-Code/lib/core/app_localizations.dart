@@ -201,6 +201,30 @@ class AppLocalizations {
   String get validUntilLabel => _s.validUntilLabel;
   String get done => _s.done;
   String get planActiveMessage => _s.planActiveMessage;
+
+  // Welcome screen & profile
+  String get greetingMorning => _s.greetingMorning;
+  String get greetingAfternoon => _s.greetingAfternoon;
+  String get greetingEvening => _s.greetingEvening;
+  String get greetingNight => _s.greetingNight;
+  String get welcomeSubtitle => _s.welcomeSubtitle;
+  String get welcomeContinue => _s.welcomeContinue;
+  String get editProfile => _s.editProfile;
+  String get editProfileSubtitle => _s.editProfileSubtitle;
+  String get yourNameLabel => _s.yourNameLabel;
+  String get yourNameHint => _s.yourNameHint;
+  String get chooseAvatarLabel => _s.chooseAvatarLabel;
+  String get saveProfile => _s.saveProfile;
+  String get statOffline => _s.statOffline;
+  String get statSizing => _s.statSizing;
+  String get statLanguages => _s.statLanguages;
+
+  String greetingForHour(int hour) {
+    if (hour >= 5 && hour < 12) return greetingMorning;
+    if (hour >= 12 && hour < 17) return greetingAfternoon;
+    if (hour >= 17 && hour < 21) return greetingEvening;
+    return greetingNight;
+  }
 }
 
 class _LocalizedStrings {
@@ -286,6 +310,21 @@ class _LocalizedStrings {
     required this.validUntilLabel,
     required this.done,
     required this.planActiveMessage,
+    required this.greetingMorning,
+    required this.greetingAfternoon,
+    required this.greetingEvening,
+    required this.greetingNight,
+    required this.welcomeSubtitle,
+    required this.welcomeContinue,
+    required this.editProfile,
+    required this.editProfileSubtitle,
+    required this.yourNameLabel,
+    required this.yourNameHint,
+    required this.chooseAvatarLabel,
+    required this.saveProfile,
+    required this.statOffline,
+    required this.statSizing,
+    required this.statLanguages,
   });
 
   final String appTitle;
@@ -374,6 +413,22 @@ class _LocalizedStrings {
   final String validUntilLabel;
   final String done;
   final String planActiveMessage;
+
+  final String greetingMorning;
+  final String greetingAfternoon;
+  final String greetingEvening;
+  final String greetingNight;
+  final String welcomeSubtitle;
+  final String welcomeContinue;
+  final String editProfile;
+  final String editProfileSubtitle;
+  final String yourNameLabel;
+  final String yourNameHint;
+  final String chooseAvatarLabel;
+  final String saveProfile;
+  final String statOffline;
+  final String statSizing;
+  final String statLanguages;
 }
 
 const Map<String, _LocalizedStrings> _translations = {
@@ -472,6 +527,21 @@ const _enStrings = _LocalizedStrings(
   validUntilLabel: 'Valid until',
   done: 'Done',
   planActiveMessage: 'You are currently subscribed to this plan.',
+  greetingMorning: 'Good morning',
+  greetingAfternoon: 'Good afternoon',
+  greetingEvening: 'Good evening',
+  greetingNight: 'Welcome back',
+  welcomeSubtitle: 'Ready to make every raindrop count today?',
+  welcomeContinue: 'Continue to Dashboard',
+  editProfile: 'Edit Profile',
+  editProfileSubtitle: 'Personalize your name and profile picture',
+  yourNameLabel: 'Your name',
+  yourNameHint: 'Enter your name',
+  chooseAvatarLabel: 'Choose profile picture',
+  saveProfile: 'Save Profile',
+  statOffline: 'Offline Ready',
+  statSizing: 'Smart Sizing',
+  statLanguages: '7 Languages',
 );
 
 const _taStrings = _LocalizedStrings(
@@ -560,6 +630,21 @@ const _taStrings = _LocalizedStrings(
   validUntilLabel: 'செல்லுபடியாகும் தேதி',
   done: 'முடிந்தது',
   planActiveMessage: 'நீங்கள் தற்போது இந்த திட்டத்தில் உள்ளீர்கள்.',
+  greetingMorning: 'காலை வணக்கம்',
+  greetingAfternoon: 'மதிய வணக்கம்',
+  greetingEvening: 'மாலை வணக்கம்',
+  greetingNight: 'மீண்டும் வருக',
+  welcomeSubtitle: 'இன்று ஒவ்வொரு மழைத்துளியையும் சேமிக்கத் தயாரா?',
+  welcomeContinue: 'முகப்பிற்குச் செல்லவும்',
+  editProfile: 'சுயவிவரத்தைத் திருத்து',
+  editProfileSubtitle: 'உங்கள் பெயர் மற்றும் சுயவிவரப் படத்தை மாற்றவும்',
+  yourNameLabel: 'உங்கள் பெயர்',
+  yourNameHint: 'பெயரை உள்ளிடவும்',
+  chooseAvatarLabel: 'சுயவிவரப் படத்தைத் தேர்ந்தெடுக்கவும்',
+  saveProfile: 'சேமி',
+  statOffline: 'ஆஃப்லைன்',
+  statSizing: 'துல்லிய அளவு',
+  statLanguages: '7 மொழிகள்',
 );
 
 const _hiStrings = _LocalizedStrings(
@@ -648,6 +733,21 @@ const _hiStrings = _LocalizedStrings(
   validUntilLabel: 'वैधता तिथि',
   done: 'पूर्ण',
   planActiveMessage: 'आप वर्तमान में इस प्लान के सदस्य हैं।',
+  greetingMorning: 'सुप्रभात',
+  greetingAfternoon: 'नमस्ते',
+  greetingEvening: 'शुभ संध्या',
+  greetingNight: 'फिर से स्वागत है',
+  welcomeSubtitle: 'क्या आप आज हर बारिश की बूंद सहेजने के लिए तैयार हैं?',
+  welcomeContinue: 'डैशबोर्ड पर जाएं',
+  editProfile: 'प्रोफ़ाइल संपादित करें',
+  editProfileSubtitle: 'अपना नाम और प्रोफ़ाइल चित्र चुनें',
+  yourNameLabel: 'आपका नाम',
+  yourNameHint: 'अपना नाम लिखें',
+  chooseAvatarLabel: 'प्रोफ़ाइल चित्र चुनें',
+  saveProfile: 'प्रोफ़ाइल सहेजें',
+  statOffline: 'ऑफ़लाइन तैयार',
+  statSizing: 'स्मार्ट प्लानिंग',
+  statLanguages: '7 भाषाएँ',
 );
 
 const _teStrings = _LocalizedStrings(
@@ -736,6 +836,21 @@ const _teStrings = _LocalizedStrings(
   validUntilLabel: 'చెల్లుబాటు తేదీ',
   done: 'పూర్తి',
   planActiveMessage: 'మీరు ప్రస్తుతం ఈ ప్లాన్‌లో ఉన్నారు.',
+  greetingMorning: 'శుభోదయం',
+  greetingAfternoon: 'శుభ మధ్యాహ్నం',
+  greetingEvening: 'శుభ సాయంత్రం',
+  greetingNight: 'తిరిగి స్వాగతం',
+  welcomeSubtitle: 'ఈరోజు ప్రతి వర్షపు చుక్కను సేకరించడానికి సిద్ధమా?',
+  welcomeContinue: 'డ్యాష్‌బోర్డ్‌కు వెళ్లండి',
+  editProfile: 'ప్రొఫైల్ సవరించండి',
+  editProfileSubtitle: 'మీ పేరు మరియు ప్రొఫైల్ చిత్రాన్ని మార్చండి',
+  yourNameLabel: 'మీ పేరు',
+  yourNameHint: 'మీ పేరును నమోదు చేయండి',
+  chooseAvatarLabel: 'ప్రొఫైల్ చిత్రాన్ని ఎంచుకోండి',
+  saveProfile: 'ప్రొఫైల్ సేవ్ చేయండి',
+  statOffline: 'ఆఫ్‌లైన్ సిద్ధం',
+  statSizing: 'స్మార్ట్ సైజింగ్',
+  statLanguages: '7 భాషలు',
 );
 
 const _mlStrings = _LocalizedStrings(
@@ -824,6 +939,21 @@ const _mlStrings = _LocalizedStrings(
   validUntilLabel: 'കാലാവധി',
   done: 'ശരി',
   planActiveMessage: 'നിങ്ങൾ ഇപ്പോൾ ഈ പ്ലാനിലാണ്.',
+  greetingMorning: 'സുപ്രഭാതം',
+  greetingAfternoon: 'ശുഭ ഉച്ചയ്ക്ക്',
+  greetingEvening: 'ശുഭ സായാഹ്നം',
+  greetingNight: 'തിരികെ സ്വാഗതം',
+  welcomeSubtitle: 'ഇന്ന് ഓരോ മഴത്തുള്ളിയും സംരക്ഷിക്കാൻ തയ്യാറാണോ?',
+  welcomeContinue: 'ഡാഷ്‌ബോർഡിലേക്ക് പോകുക',
+  editProfile: 'പ്രൊഫൈൽ തിരുത്തുക',
+  editProfileSubtitle: 'നിങ്ങളുടെ പേരും പ്രൊഫൈൽ ചിത്രവും മാറ്റുക',
+  yourNameLabel: 'നിങ്ങളുടെ പേര്',
+  yourNameHint: 'പേര് നൽകുക',
+  chooseAvatarLabel: 'പ്രൊഫൈൽ ചിത്രം തിരഞ്ഞെടുക്കൂ',
+  saveProfile: 'സേവ് ചെയ്യുക',
+  statOffline: 'ഓഫ്‌ലൈൻ',
+  statSizing: 'സ്മാർട്ട് പ്ലാൻ',
+  statLanguages: '7 ഭാഷകൾ',
 );
 
 const _knStrings = _LocalizedStrings(
@@ -912,6 +1042,21 @@ const _knStrings = _LocalizedStrings(
   validUntilLabel: 'ಮಾನ್ಯತೆ ದಿನಾಂಕ',
   done: 'ಮುಗಿಯಿತು',
   planActiveMessage: 'ನೀವು ಪ್ರಸ್ತುತ ಈ ಯೋಜನೆಯಲ್ಲಿದ್ದೀರಿ.',
+  greetingMorning: 'ಶುಭೋದಯ',
+  greetingAfternoon: 'ಶುಭ ಮಧ್ಯಾಹ್ನ',
+  greetingEvening: 'ಶುಭ ಸಂಜೆ',
+  greetingNight: 'ಮತ್ತೆ ಸ್ವಾಗತ',
+  welcomeSubtitle: 'ಇಂದು ಪ್ರತಿ ಮಳೆಹನಿಯನ್ನು ಉಳಿಸಲು ಸಿದ್ಧವೇ?',
+  welcomeContinue: 'ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಮುಂದುವರಿಯಿರಿ',
+  editProfile: 'ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ',
+  editProfileSubtitle: 'ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಪ್ರೊಫೈಲ್ ಚಿತ್ರವನ್ನು ಬದಲಿಸಿ',
+  yourNameLabel: 'ನಿಮ್ಮ ಹೆಸರು',
+  yourNameHint: 'ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ',
+  chooseAvatarLabel: 'ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ',
+  saveProfile: 'ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ',
+  statOffline: 'ಆಫ್‌ಲೈನ್',
+  statSizing: 'ಸ್ಮಾರ್ಟ್ ಯೋಜನೆ',
+  statLanguages: '7 ಭಾಷೆಗಳು',
 );
 
 const _esStrings = _LocalizedStrings(
@@ -1000,4 +1145,19 @@ const _esStrings = _LocalizedStrings(
   validUntilLabel: 'Válido hasta',
   done: 'Listo',
   planActiveMessage: 'Ya tienes este plan activo.',
+  greetingMorning: 'Buenos días',
+  greetingAfternoon: 'Buenas tardes',
+  greetingEvening: 'Buenas noches',
+  greetingNight: 'Bienvenido de nuevo',
+  welcomeSubtitle: '¿Listo para aprovechar cada gota de lluvia hoy?',
+  welcomeContinue: 'Ir al panel principal',
+  editProfile: 'Editar perfil',
+  editProfileSubtitle: 'Personaliza tu nombre y foto de perfil',
+  yourNameLabel: 'Tu nombre',
+  yourNameHint: 'Ingresa tu nombre',
+  chooseAvatarLabel: 'Elegir foto de perfil',
+  saveProfile: 'Guardar perfil',
+  statOffline: 'Sin conexión',
+  statSizing: 'Diseño preciso',
+  statLanguages: '7 idiomas',
 );
