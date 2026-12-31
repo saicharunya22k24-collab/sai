@@ -10,3 +10,9 @@ git_add_[BACKSPACE]_.
 
 [UP][UP][UP]
 [UP][UP][UP]
+[UP][UP][UP]_-m_[RSHIFT]'commit[RSHIFT]'
+git_push
+[RSHIFT]prompt-1_onboarding_sce[BACKSPACE]reen
+_cr[RSHIFT]
+[BACKSPACE]eate_a_beautiful_onboarding_screen_with_three_intrr[BACKSPACE]oduction_slides_add_skip,next,and_get_started_buttons
+[ESCAPE][LWIN]
